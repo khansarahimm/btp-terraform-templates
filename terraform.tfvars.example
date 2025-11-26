@@ -1,0 +1,6 @@
+globalaccount_id        = "your-global-account-subdomain"
+btp_username            = "firstname.lastname@example.com"
+btp_password            = "replace-me"
+subaccount_display_name = "btp-terraform-playground"
+subaccount_region       = "eu10"
+subaccount_subdomain    = "btp-terraform-playground-yourname"
